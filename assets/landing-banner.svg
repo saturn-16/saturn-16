@@ -1,0 +1,68 @@
+<svg viewBox="0 0 1000 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="mtnBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#2E1065"/>
+    </linearGradient>
+    <linearGradient id="mtnFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2E1065"/>
+      <stop offset="100%" stop-color="#120720"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="220" fill="url(#sky)"/>
+
+  <circle cx="820" cy="52" r="50" fill="#A855F7" opacity="0.22">
+    <animate attributeName="r" values="42;60;42" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="820" cy="52" r="32" fill="#F5D0FE">
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <g fill="#F5D0FE">
+    <circle cx="60" cy="30" r="1.6"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.3s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="60" r="1.3"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.7s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="230" cy="25" r="1.7"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.1s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="310" cy="70" r="1.4"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.5s" begin="1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="410" cy="35" r="1.6"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.9s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="20" r="1.3"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.4s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="600" cy="55" r="1.6"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.3s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="670" cy="20" r="1.4"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.6s" begin="1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="930" cy="40" r="1.5"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.8s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="970" cy="90" r="1.3"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.2s" begin="1.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <polygon points="0,220 0,140 150,60 300,150 450,90 600,160 750,70 900,150 1000,120 1000,220" fill="url(#mtnBack)"/>
+  <polygon points="0,220 0,180 200,110 380,190 550,130 720,200 900,140 1000,180 1000,220" fill="url(#mtnFront)"/>
+
+  <rect x="0" y="0" width="1000" height="3" fill="#22D3EE" opacity="0">
+    <animate attributeName="y" values="0;220" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.7;0.7;0" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <g filter="url(#textGlow)" text-anchor="middle">
+    <text x="380" y="112" font-family="Verdana, Geneva, sans-serif" font-size="46" font-weight="700" fill="#F5F3FF" letter-spacing="2">
+      GAURAV KUMAR
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="380" y="148" font-family="Verdana, Geneva, sans-serif" font-size="19" font-weight="500" fill="#D8B4FE" letter-spacing="1">
+      Cybersecurity Engineer | AI Developer
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" begin="0.4s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <defs>
+    <filter id="textGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+</svg>
