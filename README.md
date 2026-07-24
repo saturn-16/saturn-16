@@ -27,7 +27,21 @@
 
 ### 📜 About Me
 
-> Cybersecurity + Software Engineering student at **VIT Bhopal**, building secure and intelligent systems at the intersection of **AI, cloud security, and full-stack development**. CTF competitor, currently exploring agentic AI and security automation, and always open to interesting collaborations.
+> I'm a software engineer and computer science student passionate about building practical, scalable, and user-focused applications. My interests span **software engineering, artificial intelligence, cybersecurity, cloud computing, and full-stack development**, and I enjoy solving real-world problems through technology.
+>
+> I have experience designing and developing end-to-end applications—from intuitive frontends and robust backend APIs to AI-powered features and secure cloud deployments. I enjoy learning new technologies, writing clean and maintainable code, and continuously improving my problem-solving skills through hands-on projects, open-source contributions, and technical challenges.
+>
+> **Areas of Interest**
+>
+> * 💻 Software Engineering & Full-Stack Development
+> * 🤖 Artificial Intelligence & Machine Learning
+> * ☁️ Cloud Computing & DevOps
+> * 🔐 Cybersecurity & Secure Software Development
+> * 📊 Data Structures, Algorithms & System Design
+> * 🚀 Building impactful products that solve real-world problems
+>
+> I'm always open to collaborating on meaningful projects, contributing to open source, participating in hackathons, and connecting with developers, researchers, and builders who enjoy creating innovative technology.
+
 
 <br/>
 
