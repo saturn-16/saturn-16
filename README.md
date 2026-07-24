@@ -2,15 +2,16 @@
 
 <img src="./assets/landscape-banner.svg" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Cybersecurity+%40+VIT+Bhopal;Full+Stack+%2B+AI+Builder;CTF+Player+%7C+Open+Source" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Cybersecurity+Developer;Full+Stack+%2B+AI+Builder;Active+Contributor;Problem+Solver" alt="Typing SVG" />
 
 <br/>
 
 <img src="https://img.shields.io/badge/Status-Online-43B581?style=for-the-badge&logo=discord&logoColor=white"/>
 <img src="https://img.shields.io/badge/CTF-Winner-6D28D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/B.Tech-Cybersecurity-4F46E5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/B.Tech-COMPUTER SCIENCE-4F46E5?style=for-the-badge"/>
 
 <br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=700&color=FFFFFF&center=true&vCenter=true&width=600&lines=My+Socials;Lets+Connect!" alt="Typing SVG" />
 
 <a href="https://gaurav16kumar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/gaur4avkumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
