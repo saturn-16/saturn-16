@@ -1,74 +1,187 @@
+# <img src="./assets/landscape-banner.svg" width="100%"/>
 <div align="center">
 
-<img src="./assets/landscape-banner.svg" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Cybersecurity+Developer;Full+Stack+%2B+AI+Builder;Active+Contributor;Problem+Solver" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=900&lines=Cybersecurity+Engineer;AI+%26+Machine+Learning+Developer;Full+Stack+Software+Engineer;Building+Secure+and+Intelligent+Systems;Open+Source+Contributor" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Status-Online-43B581?style=for-the-badge&logo=discord&logoColor=white"/>
-<img src="https://img.shields.io/badge/CTF-Winner-6D28D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/B.Tech-COMPUTER SCIENCE-4F46E5?style=for-the-badge"/>
-
-<br/><br/>
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=700&color=FFFFFF&center=true&vCenter=true&width=600&lines=My+Socials;Lets+Connect!" alt="Typing SVG" />
-
-<a href="https://gaurav16kumar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/gaur4avkumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:gk16122004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/saturn-16"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-
-</div>
+![](https://img.shields.io/badge/VIT_Bhopal-Cybersecurity-6D28D9?style=for-the-badge)
+![](https://img.shields.io/badge/B.Tech-CSE_Cybersecurity-4F46E5?style=for-the-badge)
+![](https://img.shields.io/badge/CTF-Winner-7C3AED?style=for-the-badge)
+![](https://img.shields.io/badge/Bhopal-India-8B5CF6?style=for-the-badge)
 
 <br/>
 
-<div align="center">
-<img src="./assets/grass-divider.svg" width="100%"/>
-</div>
+<a href="https://gaurav16kumar.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-### 📜 About Me
+<a href="https://www.linkedin.com/in/gaur4avkumar/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-> I'm a software engineer and computer science student passionate about building practical, scalable, and user-focused applications. My interests span **software engineering, artificial intelligence, cybersecurity, cloud computing, and full-stack development**, and I enjoy solving real-world problems through technology.
->
-> I have experience designing and developing end-to-end applications—from intuitive frontends and robust backend APIs to AI-powered features and secure cloud deployments. I enjoy learning new technologies, writing clean and maintainable code, and continuously improving my problem-solving skills through hands-on projects, open-source contributions, and technical challenges.
->
-> **Areas of Interest**
->
-> * 💻 Software Engineering & Full-Stack Development
-> * 🤖 Artificial Intelligence & Machine Learning
-> * ☁️ Cloud Computing & DevOps
-> * 🔐 Cybersecurity & Secure Software Development
-> * 📊 Data Structures, Algorithms & System Design
-> * 🚀 Building impactful products that solve real-world problems
->
-> I'm always open to collaborating on meaningful projects, contributing to open source, participating in hackathons, and connecting with developers, researchers, and builders who enjoy creating innovative technology.
+<a href="mailto:gk16122004@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
+<a href="https://github.com/saturn-16">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <br/>
 
-<div align="center">
-<img src="./assets/grass-divider.svg" width="100%"/>
-</div>
-
-### 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,js,react,tailwind,fastapi,flask,mysql,mongodb,docker,git,linux&theme=dark" />
+![](https://komarev.com/ghpvc/?username=saturn-16\&style=for-the-badge\&color=7C3AED)
+![](https://img.shields.io/github/stars/saturn-16?style=for-the-badge\&color=A855F7)
 
 </div>
 
-<br/>
+---
+
+# About
+
+I am a Cybersecurity and Software Engineering student passionate about building secure, scalable, and intelligent systems that solve real-world challenges.
+
+My work focuses on the intersection of **Cybersecurity**, **Artificial Intelligence**, **Machine Learning**, **Cloud Security**, and **Full Stack Development**. I enjoy designing products that combine strong engineering practices with practical security solutions.
+
+Over the years, I have built projects involving phishing detection, threat intelligence, cloud security analysis, secure file sharing, computer vision, satellite imagery analysis, and AI-powered security automation.
+
+### Open To
+
+* Software Engineering Internships
+* Cybersecurity Internships
+* AI / ML Engineering Roles
+* Full Stack Development Opportunities
+* Open Source Collaborations
+* Innovative Product Development
+
+---
+
+# Tech Stack
+
+### Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" />
+</p>
+
+### Frontend
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,tailwind,html,css" />
+</p>
+
+### Backend & Databases
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,mongodb" />
+</p>
+
+### Cloud, DevOps & Tooling
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,aws" />
+</p>
+
+---
+
+# Featured Projects
+
+<details>
+<summary><b>CyberSphere</b></summary>
+
+### Enterprise Cybersecurity Platform
+
+| Category    | Details                             |
+| ----------- | ----------------------------------- |
+| Stack       | React, FastAPI, Python, TailwindCSS |
+| Scale       | 1000+ URLs & Messages Analyzed      |
+| Performance | Real-Time Threat Detection          |
+| Security    | AES-256 Encryption                  |
+| Impact      | Unified Security Platform           |
+| Repository  | https://github.com/saturn-16/Cyber-Sphere|
+
+CyberSphere is a full-stack cybersecurity platform that combines phishing detection, cloud security analysis, secure file sharing, malware intelligence, and AI-powered threat scoring into a single unified dashboard.
+
+</details>
+
+<details>
+<summary><b>YouTube Guardian</b></summary>
+
+### Real-Time Livestream Protection System
+
+| Category    | Details                       |
+| ----------- | ----------------------------- |
+| Stack       | Python, FastAPI, Scikit-Learn |
+| Scale       | 10,000+ Training Samples      |
+| Performance | 92% Detection Accuracy        |
+| Security    | Multi-Layer Threat Detection  |
+| Impact      | Live Chat Protection          |
+| Repository  | https://github.com/saturn-16/Youtube-Guardian|
+
+YouTube Guardian protects livestream communities against phishing attacks and malicious links by combining machine learning models with real-time threat intelligence services.
+
+</details>
+
+<details>
+<summary><b>GIS Urban AI Analyser</b></summary>
+
+### Computer Vision & Spatial Intelligence Platform
+
+| Category    | Details                            |
+| ----------- | ---------------------------------- |
+| Stack       | Python, Flask, TensorFlow, Docker  |
+| Scale       | Multi-Class Satellite Segmentation |
+| Performance | Deep Learning Powered              |
+| Security    | Containerized Deployment           |
+| Impact      | Urban Growth Prediction            |
+| Repository  | https://github.com/saturn-16/GIS   |
+
+An advanced spatial intelligence platform that performs satellite image segmentation, land-use classification, urban growth prediction, and AI-driven environmental analysis.
+
+</details>
+
+<details>
+<summary><b>AI Phishing Detection System</b></summary>
+
+### Intelligent Threat Detection Engine
+
+| Category    | Details                           |
+| ----------- | --------------------------------- |
+| Stack       | Python, Scikit-Learn, FastAPI     |
+| Scale       | Large Threat Intelligence Dataset |
+| Performance | High Precision Classification     |
+| Security    | Multi-API Validation              |
+| Impact      | Reduced False Positives           |
+| Repository  | https://github.com/saturn-16/AI-Phishing-Detection-Web-App|
+
+A machine learning powered phishing detection engine integrated with VirusTotal, Google Safe Browsing, and AbuseIPDB for enhanced threat identification and analysis.
+
+</details>
+
+---
+
+# Achievements
 
 <div align="center">
-<img src="./assets/grass-divider.svg" width="100%"/>
+
+| Recognition              | Details                                          |
+| ------------------------ | ------------------------------------------------ |
+| 🏆 CTF Winner            | Winner of HackSecure CTF Competition             |
+| 🥉 Ideathon Finalist     | Secured 3rd Position in HackSecure Ideathon      |
+| 🛡️ Security Builder     | Developed Multiple AI-Powered Security Platforms |
+| 🌐 Open Source Developer | Building Public Cybersecurity & AI Projects      |
+| 🎓 Cybersecurity Student | CSE Cybersecurity at VIT Bhopal                  |
+
 </div>
 
-### 📊 GitHub Analytics
+---
+
+# GitHub Analytics
 
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=saturn-16&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=saturn-16&theme=tokyonight&hide_border=true"/>
 
 </div>
@@ -76,17 +189,89 @@
 <br/>
 
 <div align="center">
-<img src="./assets/grass-divider.svg" width="100%"/>
+
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saturn-16&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </div>
 
-### 🌌 Contribution Activity
+---
+
+# Developer Metrics
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saturn-16&bg_color=0D1117&color=8B5CF6&line=7C3AED&point=A855F7&area=true&hide_border=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saturn-16&theme=tokyonight" width="100%"/>
 
 </div>
 
-<br/>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:4F46E5,50:7C3AED,100:A855F7"/>
+# Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=saturn-16&bg_color=0D1117&color=8B5CF6&line=7C3AED&point=A855F7&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+# Current Focus
+
+```yaml
+Learning:
+  - Advanced Machine Learning
+  - Cloud Security
+  - System Design
+  - MLOps
+
+Building:
+  - CyberSphere
+  - AI Security Platforms
+  - Threat Intelligence Systems
+
+Exploring:
+  - Agentic AI
+  - Security Automation
+  - Generative AI Applications
+
+Open_To:
+  - Software Engineering Internships
+  - Cybersecurity Roles
+  - AI Engineering Opportunities
+  - Open Source Collaboration
+```
+
+---
+
+# Connect
+
+<div align="center">
+
+<a href="mailto:gk16122004@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/gaur4avkumar/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/saturn-16">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://my-portfolio-five-psi-4da2goppdv.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### Engineering Secure Systems for the Intelligent World of Tomorrow
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:4F46E5,50:7C3AED,100:A855F7"/>
