@@ -216,34 +216,6 @@ A machine learning powered phishing detection engine integrated with VirusTotal,
 
 ---
 
-# Current Focus
-
-```yaml
-Learning:
-  - Advanced Machine Learning
-  - Cloud Security
-  - System Design
-  - MLOps
-
-Building:
-  - CyberSphere
-  - AI Security Platforms
-  - Threat Intelligence Systems
-
-Exploring:
-  - Agentic AI
-  - Security Automation
-  - Generative AI Applications
-
-Open_To:
-  - Software Engineering Internships
-  - Cybersecurity Roles
-  - AI Engineering Opportunities
-  - Open Source Collaboration
-```
-
----
-
 # Connect
 
 <div align="center">
