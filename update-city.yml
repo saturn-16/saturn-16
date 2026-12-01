@@ -1,0 +1,30 @@
+name: Update contribution city
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours; change to "0 1 * * *" for once a day
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+  push:
+    paths: ["build_city.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build city from my real contributions
+        run: python build_city.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-city.svg
+          git diff --cached --quiet || (git commit -m "chore: update contribution city" && git push)
