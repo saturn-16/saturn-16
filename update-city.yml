@@ -2,8 +2,8 @@ name: Update contribution city
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours; change to "0 1 * * *" for once a day
-  workflow_dispatch:         # lets you run it by hand from the Actions tab
+    - cron: "0 */2 * * *"   
+  workflow_dispatch:        
   push:
     paths: ["build_city.py"]
 
