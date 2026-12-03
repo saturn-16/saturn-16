@@ -16,7 +16,7 @@ from xml.sax.saxutils import escape as esc
 USER = "saturn-16"
 # Choose which repos appear on the four moon cards (exact repo names, max 4).
 # Leave the list empty [] to use your pinned repos instead.
-MOON_REPOS = ["Cyber-Sphere" , "RawTake" , "AI-Phishing-Detection-Web-App" , "Autonomous-Web-Testing-Agent"]   # example: ["RawTake", "GateKeep-RAG", "Cyber-Sphere", "my-other-repo"]
+MOON_REPOS = ["Cyber-Sphere" , "RawTake" , "AI-Phishing-Detection-Web-App" , "GateKeep-RAG"]   # example: ["RawTake", "GateKeep-RAG", "Cyber-Sphere", "my-other-repo"]
 AUTO_WORKING_ON = True   # rewrites "Working on X right now" in your bio with your latest pushed repo
 TOKEN = os.environ.get("GITHUB_TOKEN")
 HDR = {"User-Agent": "profile-builder", "Accept": "application/vnd.github+json"}
